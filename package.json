@@ -1,0 +1,23 @@
+{
+	"name": "foxmayn-cli",
+	"version": "1.0.0",
+	"description": "Scaffold project templates",
+	"license": "ISC",
+	"author": "Nas",
+	"engines": {
+		"node": ">=18"
+	},
+	"files": [
+		"cli.js",
+		"README.md"
+	],
+	"bin": {
+		"foxmayn": "./cli.js"
+	},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"dependencies": {
+		"degit": "^2.8.4"
+	}
+}
