@@ -9,13 +9,14 @@
 	},
 	"files": [
 		"cli.js",
-		"README.md"
+		"README.md",
+		"LICENSE"
 	],
 	"bin": {
 		"foxmayn": "./cli.js"
 	},
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"test": "node test/cli.test.js"
 	},
 	"dependencies": {
 		"degit": "^2.8.4"

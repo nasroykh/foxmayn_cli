@@ -1,6 +1,8 @@
 # Dependencies
 node_modules/
-package-lock.json
+
+# Keep a lockfile committed for reproducible installs.
+# (package-lock.json is intentionally tracked.)
 pnpm-lock.yaml
 yarn.lock
 
